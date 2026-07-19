@@ -27,19 +27,21 @@ export function CategoriesGrid() {
             >
               <Link
                 href={`/collections/${cat.slug}`}
-                className="group relative block aspect-square overflow-hidden rounded-2xl ring-1 ring-black/5"
+                className="group relative block aspect-square overflow-hidden rounded-[2rem] border border-white/70 bg-[var(--color-beige-100)] shadow-[0_16px_50px_-30px_rgba(120,90,60,0.3)] transition-transform duration-500 hover:-translate-y-1"
               >
                 <Image
                   src={cat.image}
                   alt={cat.nom}
                   fill
                   sizes="(max-width: 768px) 40vw, 20vw"
-                  className="object-cover transition-transform duration-700 group-hover:scale-110"
+                  className="object-cover transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-black/10 to-transparent" />
-                <span className="absolute inset-x-0 bottom-0 p-3 text-center font-serif text-sm font-medium text-white sm:text-base">
-                  {cat.nom}
-                </span>
+                <div className="absolute inset-x-0 bottom-0 p-4 text-center">
+                  <p className="font-serif text-base font-semibold uppercase tracking-[0.1em] text-white sm:text-lg">
+                    {cat.nom}
+                  </p>
+                </div>
               </Link>
             </motion.div>
           ))}

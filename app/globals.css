@@ -1,34 +1,37 @@
 @import "tailwindcss";
 
 :root {
-  --background: #fffaf6;
-  --foreground: #3a2e2a;
+  --background: #fff8f2;
+  --foreground: #342a24;
+  --surface: #fcf5ef;
+  --surface-soft: #f7ede4;
 
   /* Rose poudré */
   --color-rose-50: #fdf3f1;
-  --color-rose-100: #f9e5e0;
-  --color-rose-200: #f0cec5;
+  --color-rose-100: #f9e4de;
+  --color-rose-200: #f1d1c4;
 
   /* Blanc cassé */
-  --color-blanc-casse: #fdf8f3;
+  --color-blanc-casse: #fcf4ec;
 
   /* Beige doux */
-  --color-beige-50: #fbf5ec;
+  --color-beige-50: #fbf0e6;
   --color-beige-100: #f3e6d3;
 
   /* Doré champagne */
-  --color-champagne-100: #f4e6c3;
-  --color-champagne-400: #dfc26b;
+  --color-champagne-100: #f6e7ca;
+  --color-champagne-400: #e3c781;
   --color-champagne-500: #d4af37;
-  --color-champagne-600: #c19a2e;
-  --color-champagne-700: #9c7a22;
+  --color-champagne-600: #c39a2d;
+  --color-champagne-700: #94722a;
 
-  --color-ink: #3a2e2a;
+  --color-ink: #342a24;
   --color-ink-soft: #7a6a63;
+  --color-muted: #8b756a;
 
-  --font-serif: Georgia, "Iowan Old Style", "Palatino Linotype", "Book Antiqua", serif;
-  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial,
-    sans-serif;
+  --font-serif: Georgia, "Times New Roman", serif;
+  --font-sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
 }
 
 @theme inline {
@@ -38,21 +41,36 @@
   --font-serif: var(--font-serif);
 }
 
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
 body {
-  background: var(--color-blanc-casse);
+  min-height: 100vh;
+  background: radial-gradient(circle at top left, rgba(212, 175, 55, 0.12), transparent 24%),
+    radial-gradient(circle at bottom right, rgba(249, 212, 184, 0.12), transparent 30%),
+    var(--color-blanc-casse);
   color: var(--foreground);
   font-family: var(--font-sans);
 }
 
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
 .font-serif {
   font-family: var(--font-serif);
+  letter-spacing: 0.01em;
 }
 
 ::selection {
   background: var(--color-champagne-400);
   color: #fff;
-}
-
-html {
-  scroll-behavior: smooth;
 }

@@ -13,17 +13,17 @@ interface BaseProps {
 
 const variantStyles: Record<ButtonVariant, string> = {
   primary:
-    "bg-[var(--color-champagne-600)] text-white hover:bg-[var(--color-champagne-700)] shadow-[0_8px_24px_-8px_rgba(212,175,55,0.55)]",
+    "bg-[var(--color-champagne-600)] text-white shadow-[0_18px_40px_-22px_rgba(212,175,55,0.45)] hover:bg-[var(--color-champagne-700)] hover:-translate-y-0.5",
   secondary:
-    "bg-white text-[var(--color-ink)] border border-[var(--color-rose-200)] hover:bg-[var(--color-rose-50)]",
+    "bg-white text-[var(--color-ink)] border border-[var(--color-rose-200)] hover:bg-[var(--color-rose-50)] shadow-sm",
   whatsapp:
-    "bg-[#25D366] text-white hover:bg-[#1ebc59] shadow-[0_8px_24px_-8px_rgba(37,211,102,0.55)]",
+    "bg-[#25D366] text-white shadow-[0_14px_36px_-18px_rgba(37,211,102,0.55)] hover:bg-[#1ebc59] hover:-translate-y-0.5",
   outline:
     "border border-white/70 text-white hover:bg-white/10",
 };
 
 const baseStyles =
-  "inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold tracking-wide transition-all duration-300 whitespace-nowrap";
+  "inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold tracking-wide transition-all duration-300 whitespace-nowrap motion-reduce:transform-none";
 
 export function Button({
   children,

@@ -27,14 +27,14 @@ export function ProductsExplorer({ products }: { products: Product[] }) {
     <div>
       <div className="mb-8 flex flex-col gap-4">
         <SearchBar value={query} onChange={setQuery} placeholder="Rechercher une robe, un sac, un parfum..." />
-        <div className="flex flex-wrap gap-2">
+        <div className="flex flex-wrap gap-3">
           <button
             type="button"
             onClick={() => setActiveCategory(null)}
             className={cn(
-              "rounded-full px-4 py-2 text-xs font-semibold transition-colors",
+              "rounded-full px-5 py-2 text-xs font-semibold uppercase tracking-[0.12em] transition-all duration-300",
               activeCategory === null
-                ? "bg-[var(--color-champagne-600)] text-white"
+                ? "bg-[var(--color-champagne-600)] text-white shadow-[0_10px_30px_-20px_rgba(212,175,55,0.45)]"
                 : "bg-white text-[var(--color-ink-soft)] ring-1 ring-[var(--color-rose-200)] hover:bg-[var(--color-rose-50)]"
             )}
           >
@@ -46,9 +46,9 @@ export function ProductsExplorer({ products }: { products: Product[] }) {
               type="button"
               onClick={() => setActiveCategory(cat.slug)}
               className={cn(
-                "rounded-full px-4 py-2 text-xs font-semibold transition-colors",
+                "rounded-full px-5 py-2 text-xs font-semibold uppercase tracking-[0.12em] transition-all duration-300",
                 activeCategory === cat.slug
-                  ? "bg-[var(--color-champagne-600)] text-white"
+                  ? "bg-[var(--color-champagne-600)] text-white shadow-[0_10px_30px_-20px_rgba(212,175,55,0.45)]"
                   : "bg-white text-[var(--color-ink-soft)] ring-1 ring-[var(--color-rose-200)] hover:bg-[var(--color-rose-50)]"
               )}
             >

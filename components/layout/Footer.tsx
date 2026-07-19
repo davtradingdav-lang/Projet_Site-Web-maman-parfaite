@@ -36,14 +36,14 @@ export function Footer() {
             <a
               href="#"
               aria-label="Facebook"
-              className="flex h-9 w-9 items-center justify-center rounded-full bg-white text-[var(--color-ink)] ring-1 ring-[var(--color-rose-200)] transition-colors hover:text-[var(--color-champagne-700)]"
+              className="flex h-10 w-10 items-center justify-center rounded-full bg-white text-[var(--color-ink)] ring-1 ring-[var(--color-rose-200)] transition-colors hover:text-[var(--color-champagne-700)]"
             >
               <FacebookIcon />
             </a>
             <a
               href="#"
               aria-label="Instagram"
-              className="flex h-9 w-9 items-center justify-center rounded-full bg-white text-[var(--color-ink)] ring-1 ring-[var(--color-rose-200)] transition-colors hover:text-[var(--color-champagne-700)]"
+              className="flex h-10 w-10 items-center justify-center rounded-full bg-white text-[var(--color-ink)] ring-1 ring-[var(--color-rose-200)] transition-colors hover:text-[var(--color-champagne-700)]"
             >
               <InstagramIcon />
             </a>
@@ -52,7 +52,7 @@ export function Footer() {
 
         <div>
           <h4 className="mb-4 font-serif text-base text-[var(--color-ink)]">Navigation</h4>
-          <ul className="space-y-2.5 text-sm text-[var(--color-ink-soft)]">
+          <ul className="space-y-3 text-sm text-[var(--color-ink-soft)]">
             <li><Link href="/" className="hover:text-[var(--color-champagne-700)]">Accueil</Link></li>
             <li><Link href="/histoire" className="hover:text-[var(--color-champagne-700)]">Notre histoire</Link></li>
             <li><Link href="/collections" className="hover:text-[var(--color-champagne-700)]">Collections</Link></li>
@@ -63,7 +63,7 @@ export function Footer() {
 
         <div>
           <h4 className="mb-4 font-serif text-base text-[var(--color-ink)]">Collections</h4>
-          <ul className="space-y-2.5 text-sm text-[var(--color-ink-soft)]">
+          <ul className="space-y-3 text-sm text-[var(--color-ink-soft)]">
             {categories.slice(0, 5).map((cat) => (
               <li key={cat.slug}>
                 <Link href={`/collections/${cat.slug}`} className="hover:text-[var(--color-champagne-700)]">
@@ -76,20 +76,20 @@ export function Footer() {
 
         <div>
           <h4 className="mb-4 font-serif text-base text-[var(--color-ink)]">Coordonnées</h4>
-          <ul className="space-y-3 text-sm text-[var(--color-ink-soft)]">
-            <li className="flex gap-2.5">
+          <ul className="space-y-4 text-sm text-[var(--color-ink-soft)]">
+            <li className="flex gap-3 rounded-3xl bg-white/80 p-4 ring-1 ring-[var(--color-rose-100)]">
               <MapPin size={18} className="mt-0.5 shrink-0 text-[var(--color-champagne-600)]" />
               <span>
                 {siteConfig.adresse.ligne1}, {siteConfig.adresse.ligne2}, {siteConfig.adresse.ligne3}, {siteConfig.adresse.ville}, {siteConfig.adresse.pays}
               </span>
             </li>
-            <li className="flex gap-2.5">
+            <li className="flex gap-3 rounded-3xl bg-white/80 p-4 ring-1 ring-[var(--color-rose-100)]">
               <Phone size={18} className="mt-0.5 shrink-0 text-[var(--color-champagne-600)]" />
               <a href={`tel:${siteConfig.telephone}`} className="hover:text-[var(--color-champagne-700)]">
                 {siteConfig.telephoneAffichage}
               </a>
             </li>
-            <li className="flex gap-2.5">
+            <li className="flex gap-3 rounded-3xl bg-white/80 p-4 ring-1 ring-[var(--color-rose-100)]">
               <Clock size={18} className="mt-0.5 shrink-0 text-[var(--color-champagne-600)]" />
               <span>{siteConfig.horaires.jours} · {siteConfig.horaires.heures}</span>
             </li>
